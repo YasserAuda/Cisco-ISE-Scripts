@@ -5,8 +5,10 @@
 1. **Install Python** on your machine from the [Python Downloads page](https://www.python.org/downloads/).
 2. **Install the required libraries** by running this command in CMD:
    ```bash
-   python -m pip install requests pandas urllib3 openpyxl
+   python -m pip install requests pandas urllib3 openpyxl tabulate
    ```
+   You can also use pip install -r requirements.txt
+   
 3. **Download a code editor** such as [Visual Studio Code](https://code.visualstudio.com/download) or [Geany](https://www.geany.org/) (Geany is recommended for simplicity if you are new to VS Code).
 
 ---
