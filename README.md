@@ -1,7 +1,10 @@
 # Cisco-ISE-Scripts
+__This line will also appear in bold.__
 Cisco ISE Scripts
 
+__This line will also appear in bold.__
 One-time steps required:
+
 1-Install Python in your machine.
 https://www.python.org/downloads/
 
@@ -12,7 +15,9 @@ python -m pip install requests pandas urllib3 openpyxl
 https://code.visualstudio.com/download
 https://www.geany.org/
 
- Running the script:
+__This line will also appear in bold.__
+Running the script:
+
 To run any script, open it using Visual Studio Code or Geany and click Run
 You will always be asked to type your ERS Read-Only Account Username/Password
 
